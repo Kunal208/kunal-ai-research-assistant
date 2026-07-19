@@ -1,0 +1,12 @@
+# AI Research Assistant Requirements
+
+## What it must do (Functional Requirements)
+
+- Accept a prompt from the user in english.
+- Search a local database of documents for relevant information first.
+- Determine whether the local documents provide enough information to answer the question.
+- Search the internet if the local documents do not contain enough information.
+- Combine information from local documents and online sources into one response if needed.
+- Clearly identify where the information came from (local documents or internet sources).
+- Generate clear, concise, and easy to understand answers.
+- Support follow up questions while retaining context from previous questions.
