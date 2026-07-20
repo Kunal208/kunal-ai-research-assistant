@@ -10,3 +10,13 @@
 - Clearly identify where the information came from (local documents or internet sources).
 - Generate clear, concise, and easy to understand answers.
 - Support follow up questions while retaining context from previous questions.
+
+## How well it must do it (Non-Functional Requirements)
+
+- Return responses within a reasonable amount of time
+- Use reliable and trustworthy sources when searching the internet.
+- Present information in a clean, organized, and readable format.
+- Handle invalid or unclear questions by asking the user for clarification instead of failing.
+- Be designed so new document collections or search tools can be added easily.
+- Remain reliable even if an internet search fails by using available local information whenever possible even if it does not fully answer the question.
+
