@@ -20,3 +20,6 @@
 - Be designed so new document collections or search tools can be added easily.
 - Remain reliable even if an internet search fails by using available local information whenever possible even if it does not fully answer the question.
 
+
+fastapi 
+uvicorn 
