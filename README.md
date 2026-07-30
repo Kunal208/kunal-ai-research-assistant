@@ -15,3 +15,20 @@ Timeline & Execution: I planned to complete the project setup, write the require
 Quality & Testing:I reveiwed the requierments of the project to determine what was and wasent neccesairy
 
 Collaboration & Feedback: I changes the wat I take notes and added this to the readme
+
+Week 2
+Goal Summary:This week was focused on learning how APIs work and building the first backend service for the AI Research Assistant. I created endpoints that can receive requests and return responses, which will serve as the foundation for future AI functionality.
+
+ Deliverables Completed:I built a FastAPI backend with /health and /ask endpoints and created docs/api.md to document how each endpoint works.
+
+Technical Implementation:I used Python, FastAPI, Uvicorn, and Pydantic to create the backend, define API routes, validate incoming requests, and test the service locally.
+
+Learnings:I learned how APIs allow different parts of an application to communicate through requests and responses, and I learned how HTTP methods like GET and POST are used for different types of interactions.
+
+Challenges & Resolutions:I ran into issues activating the virtual environment and running FastAPI because of Python path and folder naming problems, but I solved them by fixing the environment setup and organizing the project structure correctly.
+
+Timeline & Execution:I planned to build the backend, test the endpoints, and document the API, and I completed all of those tasks with minor delays caused by setup and debugging issues.
+
+Quality & Testing:I tested the /health and /ask endpoints using Postman by sending successful requests and checking that invalid inputs returned the correct error responses.
+
+Collaboration & Feedback:reveiw jango and reasearch why each method had a different URL
