@@ -32,3 +32,20 @@ Timeline & Execution:I planned to build the backend, test the endpoints, and doc
 Quality & Testing:I tested the /health and /ask endpoints using Postman by sending successful requests and checking that invalid inputs returned the correct error responses.
 
 Collaboration & Feedback:reveiw jango and reasearch why each method had a different URL
+
+Week 3
+Goal Summary: This week focused on learning how data is stored, processed, and retrieved. I added a SQLite database and processed documents into chunks for future searching.
+
+Deliverables Completed: I created a qa_log database, updated /ask to save data, added /history, and created a PDF chunking script.
+
+Technical Implementation: I used Python, SQLite, pypdf, and JSON to store Q&A data and process documents into roughly 200-word chunks.
+
+Learnings: I learned about the data lifecycle, relational databases, document storage, and why documents are split into smaller chunks.
+
+Challenges & Resolutions: I had issues with Python imports, installing pypdf, and the virtual environment. I fixed them by correcting imports and using the correct Python environment.
+
+Timeline & Execution: I built the database, /history, collected documents, and created the chunking script as planned.
+
+Quality & Testing: I tested /ask and /history in Postman and confirmed that my documents were successfully converted into 421 chunks.
+
+Collaboration & Feedback:
