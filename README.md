@@ -49,3 +49,103 @@ Timeline & Execution: I built the database, /history, collected documents, and c
 Quality & Testing: I tested /ask and /history in Postman and confirmed that my documents were successfully converted into 421 chunks.
 
 Collaboration & Feedback:
+
+
+readme capstone 
+
+# AI Research Assistant
+
+## What It Does
+
+The AI Research Assistant answers questions using a collection of research documents. It uses semantic search to find relevant sections of the documents and a local Ollama language model to generate answers based only on the retrieved context.
+
+The project currently supports local document retrieval and includes a confidence check to prevent the model from answering questions when the documents do not contain enough relevant information.
+
+## How It Works
+
+1. Documents are converted into text and divided into chunks.
+2. Sentence Transformers converts each chunk into an embedding.
+3. The embeddings are stored in ChromaDB.
+4. When a user asks a question, the question is converted into an embedding.
+5. ChromaDB retrieves the most relevant document chunks.
+6. A confidence threshold checks whether the results are relevant enough.
+7. The retrieved context is sent to Ollama.
+8. Ollama generates an answer using only the provided document context.
+9. The Streamlit frontend displays the answer and its source.
+
+### Architecture
+
+User
+↓
+Streamlit
+↓
+FastAPI
+↓
+Semantic Search
+↓
+ChromaDB
+↓
+Relevant Document Chunks
+↓
+Confidence Check
+↓
+Ollama
+↓
+Answer
+
+## How to Run
+
+### 1. Activate the virtual environment
+
+Windows PowerShell:
+
+    .\venv\Scripts\Activate.ps1
+
+### 2. Start Ollama
+
+Make sure Ollama is installed and run:
+
+    ollama run llama3.2:3b
+
+### 3. Start the FastAPI server
+
+In a second terminal:
+
+    uvicorn src.main:app --reload
+
+### 4. Start Streamlit
+
+In a third terminal:
+
+    streamlit run src/app.py
+
+Open the local Streamlit URL shown in the terminal.
+
+## Technologies
+
+- Python
+- FastAPI
+- Streamlit
+- ChromaDB
+- Sentence Transformers
+- Ollama
+- SQLite
+
+## Current Documents
+
+The assistant currently uses:
+
+- FIA 2026 F1 Regulations - Section A
+- FIA 2026 F1 Regulations - Section B
+- Ferrari SF-26 article
+
+## Future Improvements
+
+With more time, I would add:
+
+- Web search fallback for questions not answered by local documents
+- Better confidence scoring
+- More documents
+- Improved document chunking
+- More advanced source citations
+- A more polished frontend
